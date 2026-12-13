@@ -5,12 +5,15 @@
   function tick() {
     var now = new Date();
     var time = now.getHours() + ':' + pad(now.getMinutes());
-    var date = now.getDate() + '. ' + (now.getMonth() + 1) + '. ' + now.getFullYear();
+    var date = window.variusDate ? window.variusDate(now) : now.getDate() + '. ' + (now.getMonth() + 1) + '. ' + now.getFullYear();
     document.querySelectorAll('.js-clock').forEach(function (el) { el.textContent = time; });
     document.querySelectorAll('.js-today').forEach(function (el) { el.textContent = date; });
   }
   tick();
   setInterval(tick, 15000);
+  // po změně jazyka: datum v novém formátu (a znovu do přeložené hlavičky)
+  document.addEventListener('varius:lang', tick);
+  var T = window.variusT || function (s) { return s; };
 
   // Světlý/tmavý vzhled screenů - společný pro celou stránku, pamatuje se.
   var mode = 'light';
@@ -38,8 +41,13 @@
     if (!img) return;
     var ph = document.createElement('div');
     ph.className = 'phone-placeholder';
-    ph.innerHTML = '<b></b><span>Ukázka bude doplněna</span>';
-    ph.querySelector('b').textContent = s.dataset.caption || '';
+    ph.innerHTML = '<b></b><span></span>';
+    function label() {
+      ph.querySelector('b').textContent = s.dataset.caption || '';
+      ph.querySelector('span').textContent = T('Ukázka bude doplněna');
+    }
+    label();
+    document.addEventListener('varius:lang', label);
     s.appendChild(ph);
     img.addEventListener('error', function () { s.classList.add('is-missing'); });
     img.addEventListener('load', function () { s.classList.remove('is-missing'); });
@@ -86,12 +94,19 @@
       b.addEventListener('click', function () { show(cur + Number(b.dataset.dir)); });
     });
     show(0);
+    document.addEventListener('varius:lang', function () {
+      show(cur);
+      if (dots) Array.prototype.forEach.call(dots.children, function (d, j) {
+        d.setAttribute('aria-label', slides[j].dataset.caption || ('' + (j + 1)));
+      });
+    });
   });
 })();
 
 // Upozornění na vydání: aspoň jeden telefon (iPhone / Android), odeslání do
 // Google tabulky (Apps Script). Odpověď je kvůli CORS neprůhledná (no-cors),
 // takže úspěch = požadavek odešel.
+var T = window.variusT || function (s) { return s; };
 document.querySelectorAll('.newsletter-form').forEach(function (f) {
   var err = f.querySelector('.form-error');
   var done = f.querySelector('.form-done');
@@ -99,7 +114,7 @@ document.querySelectorAll('.newsletter-form').forEach(function (f) {
   f.addEventListener('submit', function (e) {
     e.preventDefault();
     if (!f.querySelector('.platform-choice input:checked')) {
-      if (err) { err.textContent = 'Vyberte prosím aspoň jeden telefon.'; err.hidden = false; }
+      if (err) { err.textContent = T('Vyberte prosím aspoň jeden telefon.'); err.hidden = false; }
       return;
     }
     if (btn) btn.disabled = true;
@@ -109,7 +124,7 @@ document.querySelectorAll('.newsletter-form').forEach(function (f) {
         if (done) done.hidden = false;
       })
       .catch(function () {
-        if (err) { err.textContent = 'Odeslání se nepovedlo, zkuste to prosím znovu.'; err.hidden = false; }
+        if (err) { err.textContent = T('Odeslání se nepovedlo, zkuste to prosím znovu.'); err.hidden = false; }
         if (btn) btn.disabled = false;
       });
   });

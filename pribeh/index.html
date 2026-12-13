@@ -3,35 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>V-arius | Příběh</title>
-    <meta name="description" content="Jak V-arius vznikl: z excelového tréninkového deníku pracovníka na tři směny vznikla za půl roku aplikace.">
+    <title data-i18n>V-arius | Příběh</title>
+    <meta name="description" content="Jak V-arius vznikl: z excelového tréninkového deníku pracovníka na tři směny vznikla za půl roku aplikace." data-i18n-attr="content">
+    <script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('varius-lang')||(navigator.language||'').slice(0,2);if(l!=='cs'){document.documentElement.className+=' i18n-wait';setTimeout(function(){document.documentElement.classList.remove('i18n-wait')},3000)}}catch(e){}</script>
     <link rel="stylesheet" href="../fonts/fonts.css?v=20261121">
-    <link rel="stylesheet" href="../style.css?v=20261121b">
+    <link rel="stylesheet" href="../style.css?v=20261213">
     <link rel="stylesheet" href="../layout.css?v=20261122">
 </head>
 <body>
 
-    <nav class="app-nav" aria-label="Navigace">
+    <nav class="app-nav" aria-label="Navigace" data-i18n-attr="aria-label">
         <a class="nav-item" href="../">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21"/></svg>
-            Úvod
-        </a>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21"/></svg><span data-nav="0" data-i18n>Úvod</span></a>
         <a class="nav-item" href="../funkce/">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
-            Funkce
-        </a>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg><span data-nav="1" data-i18n>Funkce</span></a>
         <a class="nav-item" href="../pribeh/" aria-current="page">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5C4.7 20 4 19.3 4 18.5v-13z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5v-13z"/><path d="M6.5 8h2.5M6.5 11h2.5M15 8h2.5M15 11h2.5"/></svg>
-            Příběh
-        </a>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5C4.7 20 4 19.3 4 18.5v-13z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5v-13z"/><path d="M6.5 8h2.5M6.5 11h2.5M15 8h2.5M15 11h2.5"/></svg><span data-nav="2" data-i18n>Příběh</span></a>
         <a class="nav-item" href="../otazky/">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8 1c0 1.7-2.4 2.2-2.4 3.7"/><circle cx="12" cy="17" r="0.6" fill="currentColor"/></svg>
-            Otázky
-        </a>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8 1c0 1.7-2.4 2.2-2.4 3.7"/><circle cx="12" cy="17" r="0.6" fill="currentColor"/></svg><span data-nav="3" data-i18n>Otázky</span></a>
         <a class="nav-item" href="../privacy/?lang=cs">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6L12 3z"/><path d="M9 12l2 2 4-4"/></svg>
-            Soukromí
-        </a>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6L12 3z"/><path d="M9 12l2 2 4-4"/></svg><span data-nav="4" data-i18n>Soukromí</span></a>
     </nav>
 
         <main class="hero-section features story">
@@ -39,39 +30,39 @@
             <div class="board-inner">
                 <div class="board-header">
                     <span class="board-dot"></span>
-                    <span class="board-title">Příběh • <span class="js-today"></span></span>
-                    <a class="board-action" href="../" aria-label="Zpět na úvod"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg></a>
+                    <span class="board-title" data-i18n>Příběh • <span class="js-today"></span></span>
+                    <a class="board-action" href="../" aria-label="Zpět na úvod" data-i18n-attr="aria-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg></a>
                 </div>
                 <div class="board-divider"></div>
                 <div class="board-body">
                     <section class="section-card story-text">
-                        <span class="chip">Od autora</span>
-                        <h1>Jak V-arius vznikl</h1>
+                        <span class="chip" data-i18n>Od autora</span>
+                        <h1 data-i18n>Jak V-arius vznikl</h1>
 
-                        <p>Na směny pracuji už sedmnáct let. Postupně jsem se vypracoval od nuly na lepší pozici, kde jsem měl volnější režim a domů jsem nechodil tak vyčerpaný. Zhruba před rokem jsem si ale v práci zavařil a spadl jsem zpátky na dělnickou pozici, odkud jsem kdysi začínal. Zrovna v té době jsem začal studovat vysokou školu, kterou jsem nakonec nechal. Neměl jsem sílu skoro na nic a najednou jsem nevěděl, co bude dál. Těžko jsem nesl, že jsem zase na začátku. Uzavřel jsem se do sebe a cvičení šlo úplně stranou.</p>
+                        <p data-i18n>Na směny pracuji už sedmnáct let. Postupně jsem se vypracoval od nuly na lepší pozici, kde jsem měl volnější režim a domů jsem nechodil tak vyčerpaný. Zhruba před rokem jsem si ale v práci zavařil a spadl jsem zpátky na dělnickou pozici, odkud jsem kdysi začínal. Zrovna v té době jsem začal studovat vysokou školu, kterou jsem nakonec nechal. Neměl jsem sílu skoro na nic a najednou jsem nevěděl, co bude dál. Těžko jsem nesl, že jsem zase na začátku. Uzavřel jsem se do sebe a cvičení šlo úplně stranou.</p>
 
-                        <p>Po čase litování a nadávání jsem si řekl, že fňukáním nic nezměním, a ke cvičení jsem se vrátil. Brzy jsem ale zjistil, že je to mnohem těžší, než jsem čekal. Po náročné směně, a navíc každý týden v jinou dobu, se pravidelný plán udržet nedal. Začal jsem si proto vést tréninkový deník v Excelu a skládat si z něj plán podle směn. Zároveň jsem hledal aplikaci, která by pokryla všechno, čemu se věnuji, ale žádnou jsem nenašel. Vyplňování tabulek mě časem přestalo bavit a grafy z nich mi připadaly zbytečně složité.</p>
+                        <p data-i18n>Po čase litování a nadávání jsem si řekl, že fňukáním nic nezměním, a ke cvičení jsem se vrátil. Brzy jsem ale zjistil, že je to mnohem těžší, než jsem čekal. Po náročné směně, a navíc každý týden v jinou dobu, se pravidelný plán udržet nedal. Začal jsem si proto vést tréninkový deník v Excelu a skládat si z něj plán podle směn. Zároveň jsem hledal aplikaci, která by pokryla všechno, čemu se věnuji, ale žádnou jsem nenašel. Vyplňování tabulek mě časem přestalo bavit a grafy z nich mi připadaly zbytečně složité.</p>
 
-                        <p>Pak mi kamarád ukázal, jak si s pomocí umělé inteligence píše jednoduchou hru do mobilu, a pustil jsem se do toho taky. Za půl roku z toho vznikl V-arius. Stojí za ním stovky hodin práce, většinou brzy ráno před směnou a po ní.</p>
+                        <p data-i18n>Pak mi kamarád ukázal, jak si s pomocí umělé inteligence píše jednoduchou hru do mobilu, a pustil jsem se do toho taky. Za půl roku z toho vznikl V-arius. Stojí za ním stovky hodin práce, většinou brzy ráno před směnou a po ní.</p>
 
-                        <p>Všechno, co do aplikace přidávám, si nejdřív pečlivě vyzkouším na sobě a ověřím ve veřejně dostupných studiích a odborných zdrojích. Průběžně se v tom vzdělávám, aby aplikace měla skutečnou hodnotu pro lidi, kteří řeší podobné problémy nebo chtějí o svých aktivitách vědět víc. A v přidávání dalších funkcí chci pokračovat.</p>
+                        <p data-i18n>Všechno, co do aplikace přidávám, si nejdřív pečlivě vyzkouším na sobě a ověřím ve veřejně dostupných studiích a odborných zdrojích. Průběžně se v tom vzdělávám, aby aplikace měla skutečnou hodnotu pro lidi, kteří řeší podobné problémy nebo chtějí o svých aktivitách vědět víc. A v přidávání dalších funkcí chci pokračovat.</p>
                     </section>
 
                     <section class="section-card features-intro">
-                        <h2 class="section-title">Jak se aplikace vyvíjela</h2>
-                        <p>Tři zastavení za půl roku – od prvního pokusu po dnešní podobu.</p>
+                        <h2 class="section-title" data-i18n>Jak se aplikace vyvíjela</h2>
+                        <p data-i18n>Tři zastavení za půl roku – od prvního pokusu po dnešní podobu.</p>
                     </section>
 
                     <section class="section-card feature">
                         <div>
-                            <span class="feature-num">KVĚTEN 2026</span>
-                            <h2>První pokus</h2>
-                            <p>Pracovní název FitnessHub, barevná kolečka a procenta. Bylo to spíš zkoušení, co všechno se dá s umělou inteligencí postavit, ale směna už tehdy měla na obrazovce své místo.</p>
+                            <span class="feature-num" data-i18n>KVĚTEN 2026</span>
+                            <h2 data-i18n>První pokus</h2>
+                            <p data-i18n>Pracovní název FitnessHub, barevná kolečka a procenta. Bylo to spíš zkoušení, co všechno se dá s umělou inteligencí postavit, ale směna už tehdy měla na obrazovce své místo.</p>
                         </div>
                         <div class="feature-phone">
                             <div class="phone-mockup">
                                 <div class="phone-frame history-frame">
-                                    <div class="phone-slide is-active" data-caption="Květen 2026 – první pokus"><img class="phone-screen" src="../screens/pribeh/2026-05.jpg" alt="Květen 2026 – první pokus" loading="lazy"></div>
+                                    <div class="phone-slide is-active" data-caption="Květen 2026 – první pokus" data-i18n-attr="data-caption"><img class="phone-screen" src="../screens/pribeh/2026-05.jpg" alt="Květen 2026 – první pokus" loading="lazy" data-i18n-attr="alt"></div>
                                     <div class="phone-home-bar"></div>
                                 </div>
                             </div>
@@ -80,14 +71,14 @@
 
                     <section class="section-card feature">
                         <div>
-                            <span class="feature-num">ČERVEN 2026</span>
-                            <h2>První ovladač</h2>
-                            <p>Objevil se kruhový ovladač, ze kterého se jedním dotykem spouští trénink, a nahoře karta s doporučením na celý den. Z téhle podoby vychází ovládání aplikace dodnes.</p>
+                            <span class="feature-num" data-i18n>ČERVEN 2026</span>
+                            <h2 data-i18n>První ovladač</h2>
+                            <p data-i18n>Objevil se kruhový ovladač, ze kterého se jedním dotykem spouští trénink, a nahoře karta s doporučením na celý den. Z téhle podoby vychází ovládání aplikace dodnes.</p>
                         </div>
                         <div class="feature-phone">
                             <div class="phone-mockup">
                                 <div class="phone-frame history-frame">
-                                    <div class="phone-slide is-active" data-caption="Červen 2026 – první ovladač"><img class="phone-screen" src="../screens/pribeh/2026-06.jpg" alt="Červen 2026 – první ovladač" loading="lazy"></div>
+                                    <div class="phone-slide is-active" data-caption="Červen 2026 – první ovladač" data-i18n-attr="data-caption"><img class="phone-screen" src="../screens/pribeh/2026-06.jpg" alt="Červen 2026 – první ovladač" loading="lazy" data-i18n-attr="alt"></div>
                                     <div class="phone-home-bar"></div>
                                 </div>
                             </div>
@@ -96,16 +87,16 @@
 
                     <section class="section-card feature">
                         <div>
-                            <span class="feature-num">LISTOPAD 2026</span>
-                            <h2>Dnes</h2>
-                            <p>Deník, ve kterém se potkávají směny, energie, spánek, tréninky i vybavení. Aplikace je teď v testování a nové funkce dál přibývají.</p>
-                            <a class="cta-link" href="../funkce/">Co všechno umí →</a>
+                            <span class="feature-num" data-i18n>LISTOPAD 2026</span>
+                            <h2 data-i18n>Dnes</h2>
+                            <p data-i18n>Deník, ve kterém se potkávají směny, energie, spánek, tréninky i vybavení. Aplikace je teď v testování a nové funkce dál přibývají.</p>
+                            <a class="cta-link" href="../funkce/" data-i18n>Co všechno umí →</a>
                         </div>
                         <div class="feature-phone">
                             <div class="phone-mockup">
                                 <div class="phone-frame">
                                     <div class="phone-status-bar"><span class="js-clock"></span><span class="battery-icon"></span></div>
-                                    <div class="phone-slide is-active" data-caption="Listopad 2026 – dnes"><img class="phone-screen" data-light="../screens/prehled-light.jpg" data-dark="../screens/prehled-dark.jpg" alt="Listopad 2026 – dnes"></div>
+                                    <div class="phone-slide is-active" data-caption="Listopad 2026 – dnes" data-i18n-attr="data-caption"><img class="phone-screen" data-light="../screens/prehled-light.jpg" data-dark="../screens/prehled-dark.jpg" alt="Listopad 2026 – dnes" data-i18n-attr="alt"></div>
                                     <div class="phone-home-bar"></div>
                                 </div>
                             </div>
@@ -117,10 +108,11 @@
     </main>
 
     <footer class="site-footer">
-        © 2026 V-arius. Všechna práva vyhrazena.<br>
-        <a href="../privacy/?lang=cs">Zásady ochrany osobních údajů</a>
+        <span data-i18n>© 2026 V-arius. Všechna práva vyhrazena.</span><br>
+        <a href="../privacy/?lang=cs" data-i18n>Zásady ochrany osobních údajů</a>
     </footer>
 
-    <script src="../site.js?v=20261121b"></script>
+    <script src="../lang.js?v=20261213"></script>
+    <script src="../site.js?v=20261213"></script>
 </body>
 </html>

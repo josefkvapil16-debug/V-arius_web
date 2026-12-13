@@ -3,35 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>V-arius | Deník pro život na směny</title>
-    <meta name="description" content="V-arius je tréninkový a zdravotní deník pro lidi, kteří pracují na směny. Energie, spánek a trénink podle toho, kdy skutečně pracujete.">
+    <title data-i18n>V-arius | Deník pro život na směny</title>
+    <meta name="description" content="V-arius je tréninkový a zdravotní deník pro lidi, kteří pracují na směny. Energie, spánek a trénink podle toho, kdy skutečně pracujete." data-i18n-attr="content">
+    <script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('varius-lang')||(navigator.language||'').slice(0,2);if(l!=='cs'){document.documentElement.className+=' i18n-wait';setTimeout(function(){document.documentElement.classList.remove('i18n-wait')},3000)}}catch(e){}</script>
     <link rel="stylesheet" href="fonts/fonts.css?v=20261121">
-    <link rel="stylesheet" href="style.css?v=20261121b">
+    <link rel="stylesheet" href="style.css?v=20261213">
     <link rel="stylesheet" href="layout.css?v=20261122">
 </head>
 <body>
 
-    <nav class="app-nav" aria-label="Navigace">
+    <nav class="app-nav" aria-label="Navigace" data-i18n-attr="aria-label">
         <a class="nav-item" href="./" aria-current="page">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21"/></svg>
-            Úvod
-        </a>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21"/></svg><span data-nav="0" data-i18n>Úvod</span></a>
         <a class="nav-item" href="funkce/">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
-            Funkce
-        </a>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg><span data-nav="1" data-i18n>Funkce</span></a>
         <a class="nav-item" href="pribeh/">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5C4.7 20 4 19.3 4 18.5v-13z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5v-13z"/><path d="M6.5 8h2.5M6.5 11h2.5M15 8h2.5M15 11h2.5"/></svg>
-            Příběh
-        </a>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5C4.7 20 4 19.3 4 18.5v-13z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5v-13z"/><path d="M6.5 8h2.5M6.5 11h2.5M15 8h2.5M15 11h2.5"/></svg><span data-nav="2" data-i18n>Příběh</span></a>
         <a class="nav-item" href="otazky/">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8 1c0 1.7-2.4 2.2-2.4 3.7"/><circle cx="12" cy="17" r="0.6" fill="currentColor"/></svg>
-            Otázky
-        </a>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8 1c0 1.7-2.4 2.2-2.4 3.7"/><circle cx="12" cy="17" r="0.6" fill="currentColor"/></svg><span data-nav="3" data-i18n>Otázky</span></a>
         <a class="nav-item" href="privacy/?lang=cs">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6L12 3z"/><path d="M9 12l2 2 4-4"/></svg>
-            Soukromí
-        </a>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6L12 3z"/><path d="M9 12l2 2 4-4"/></svg><span data-nav="4" data-i18n>Soukromí</span></a>
     </nav>
 
     <main class="hero-section">
@@ -40,56 +31,57 @@
             <div class="board-inner">
                 <div class="board-header">
                     <span class="board-dot"></span>
-                    <span class="board-title">V-arius • <span class="js-today"></span></span>
+                    <span class="board-title" data-i18n>V-arius • <span class="js-today"></span></span>
                 </div>
                 <div class="board-divider"></div>
 
                 <div class="board-body">
                     <section class="section-card intro">
-                        <span class="chip">Deník pro život na směny</span>
+                        <span class="chip" data-i18n>Deník pro život na směny</span>
 
-                        <h1>Trénink a zdraví<br>podle toho, kdy pracuji.</h1>
+                        <h1 data-i18n>Trénink a zdraví<br>podle toho, kdy pracuji.</h1>
 
-                        <p>Sedmnáct let pracuji na směny – ranní, odpolední, noční, a každý týden to vypadá jinak. Aplikace na trénink a zdraví přitom počítají s pravidelným životem, kde se vstává pořád ve stejnou dobu, spí se stejně dlouho a cvičí se v pondělí, ve středu a v pátek. Do takového týdne se mi obecné tréninkové plány nikdy nevešly.</p>
+                        <p data-i18n>Sedmnáct let pracuji na směny – ranní, odpolední, noční, a každý týden to vypadá jinak. Aplikace na trénink a zdraví přitom počítají s pravidelným životem, kde se vstává pořád ve stejnou dobu, spí se stejně dlouho a cvičí se v pondělí, ve středu a v pátek. Do takového týdne se mi obecné tréninkové plány nikdy nevešly.</p>
 
-                        <p>Proto vzniká V-arius, všestranný deník, který zapisuje trénink, spánek, energii i zdraví a u všeho bere v úvahu, kdy zrovna pracuji. Den tak nehodnotí podle obecné normy, ale podle toho, co skutečně přinesl.</p>
+                        <p data-i18n>Proto vzniká V-arius, všestranný deník, který zapisuje trénink, spánek, energii i zdraví a u všeho bere v úvahu, kdy zrovna pracuji. Den tak nehodnotí podle obecné normy, ale podle toho, co skutečně přinesl.</p>
 
-                        <a class="cta-link" href="pribeh/">Jak V-arius vznikl →</a>
+                        <a class="cta-link" href="pribeh/" data-i18n>Jak V-arius vznikl →</a>
                     </section>
 
                     <section class="section-card">
-                        <h2 class="section-title">V čem je jiný</h2>
+                        <h2 class="section-title" data-i18n>V čem je jiný</h2>
                         <div class="highlights">
-                            <div class="highlight"><strong>Směny na prvním místě</strong><span>Ranní, odpolední, noční i 12hodinová rotace – rozpis směn je základ, od kterého se počítá všechno ostatní.</span></div>
-                            <div class="highlight"><strong>Energie podle skutečného dne</strong><span>Odhad únavy počítá se směnou, spánkem, tréninkem i dojížděním, takže ukáže, jak den skutečně zatížil, a předpoví, kdy během dne bude energie nejvyšší.</span></div>
-                            <div class="highlight"><strong>Jeden deník na všechno</strong><span>Běh a posilovna tu mají místo vedle švihadla, tance, zápasů i závodů, a k tomu se dá vést přehled o vybavení.</span></div>
-                            <div class="highlight"><strong>Data zůstávají v telefonu</strong><span>Všechno zůstává v telefonu, takže není potřeba žádný server, účet ani reklama.</span></div>
+                            <div class="highlight"><strong data-i18n>Směny na prvním místě</strong><span data-i18n>Ranní, odpolední, noční i 12hodinová rotace – rozpis směn je základ, od kterého se počítá všechno ostatní.</span></div>
+                            <div class="highlight"><strong data-i18n>Energie podle skutečného dne</strong><span data-i18n>Odhad únavy počítá se směnou, spánkem, tréninkem i dojížděním, takže ukáže, jak den skutečně zatížil, a předpoví, kdy během dne bude energie nejvyšší.</span></div>
+                            <div class="highlight"><strong data-i18n>Jeden deník na všechno</strong><span data-i18n>Běh a posilovna tu mají místo vedle švihadla, tance, zápasů i závodů, a k tomu se dá vést přehled o vybavení.</span></div>
+                            <div class="highlight"><strong data-i18n>Data zůstávají v telefonu</strong><span data-i18n>Všechno zůstává v telefonu, takže není potřeba žádný server, účet ani reklama.</span></div>
                         </div>
-                        <a class="cta-link" href="funkce/">Co všechno umí →</a>
+                        <a class="cta-link" href="funkce/" data-i18n>Co všechno umí →</a>
                     </section>
 
                     <section class="section-card" id="upozorneni">
-                        <h2 class="section-title">Upozornění na vydání</h2>
-                        <p>Aplikace je zatím v testování a vydání plánuji na jaro 2027. Kdo chce vědět, až bude k dispozici, může zanechat e-mail a zaškrtnout, na jakém telefonu ji chce používat.</p>
+                        <h2 class="section-title" data-i18n>Upozornění na vydání</h2>
+                        <p data-i18n>Aplikace je zatím v testování a vydání plánuji na jaro 2027. Kdo chce vědět, až bude k dispozici, může zanechat e-mail a zaškrtnout, na jakém telefonu ji chce používat.</p>
                         <!-- Odesílá se do Google tabulky autora (Apps Script, viz _apps_script/). -->
                         <form class="newsletter-form" data-endpoint="https://script.google.com/macros/s/AKfycbyY4bdeNO23BPPVXfoevR1gwYvccTuVGDvdA6brw54slLNPMnzDASkQdRHhAl1QXepp6g/exec" method="POST">
+                            <input type="hidden" name="lang" value="cs">
                             <input class="hp" type="text" name="web" tabindex="-1" autocomplete="off" aria-hidden="true">
-                            <input type="email" name="email" placeholder="E-mail" required>
+                            <input type="email" name="email" placeholder="E-mail" required data-i18n-attr="placeholder">
                             <fieldset class="platform-choice">
-                                <legend>Na jakém telefonu?</legend>
+                                <legend data-i18n>Na jakém telefonu?</legend>
                                 <div class="platform-switch">
                                     <label><input type="checkbox" name="ios" value="ano"><span>iPhone</span></label>
                                     <label><input type="checkbox" name="android" value="ano"><span>Android</span></label>
                                 </div>
                             </fieldset>
-                            <p class="form-error" hidden>Vyberte prosím aspoň jeden telefon.</p>
+                            <p class="form-error" hidden data-i18n>Vyberte prosím aspoň jeden telefon.</p>
                             <label class="consent">
                                 <input type="checkbox" name="souhlas" value="ano" required>
-                                <span>Souhlasím, aby byl můj e-mail použit jen ke zprávě o vydání aplikace pro zvolený telefon.</span>
+                                <span data-i18n>Souhlasím, aby byl můj e-mail použit jen ke zprávě o vydání aplikace pro zvolený telefon.</span>
                             </label>
-                            <button type="submit">Dát vědět</button>
-                            <p class="form-done" hidden>Díky, dáme vědět. E-mail se po zprávě o vydání smaže.</p>
-                            <p class="form-note">Žádná reklama ani newsletter, e-mail se nikomu nepředává. Po zprávě o vydání se smaže. Odhlásit se jde odkazem v e-mailu nebo napsat na <a href="mailto:varius.app@gmail.com">varius.app@gmail.com</a>. Více v <a href="privacy/?lang=cs#web">zásadách ochrany osobních údajů</a>.</p>
+                            <button type="submit" data-i18n>Dát vědět</button>
+                            <p class="form-done" hidden data-i18n>Díky, dáme vědět. E-mail se po zprávě o vydání smaže.</p>
+                            <p class="form-note" data-i18n>Žádná reklama ani newsletter, e-mail se nikomu nepředává. Po zprávě o vydání se smaže. Odhlásit se jde odkazem v e-mailu nebo napsat na <a href="mailto:varius.app@gmail.com">varius.app@gmail.com</a>. Více v <a href="privacy/?lang=cs#web">zásadách ochrany osobních údajů</a>.</p>
                         </form>
                     </section>
                 </div>
@@ -98,39 +90,40 @@
 
         <!-- Klikací telefon: screeny v screens/, chybějící se ukážou jako místo pro ukázku -->
         <div class="phone-gallery" data-gallery>
-            <div class="phone-mockup" title="Klepnutím zobrazíte další obrazovku">
+            <div class="phone-mockup" title="Klepnutím zobrazíte další obrazovku" data-i18n-attr="title">
                 <div class="phone-frame">
                     <div class="phone-status-bar">
                         <span class="js-clock"></span>
                         <span class="battery-icon"></span>
                     </div>
-                    <div class="phone-slide" data-caption="Přehled dne"><img class="phone-screen" data-light="screens/prehled-light.jpg" data-dark="screens/prehled-dark.jpg" alt="Přehled dne"></div>
-                    <div class="phone-slide" data-caption="Kalendář směn"><img class="phone-screen" data-light="screens/kalendar-light.jpg" data-dark="screens/kalendar-dark.jpg" alt="Kalendář směn"></div>
-                    <div class="phone-slide" data-caption="Energie"><img class="phone-screen" data-light="screens/energie-light.jpg" data-dark="screens/energie-dark.jpg" alt="Energie"></div>
-                    <div class="phone-slide" data-caption="Tréninkový plán"><img class="phone-screen" data-light="screens/plan-light.jpg" data-dark="screens/plan-dark.jpg" alt="Tréninkový plán"></div>
+                    <div class="phone-slide" data-caption="Přehled dne" data-i18n-attr="data-caption"><img class="phone-screen" data-light="screens/prehled-light.jpg" data-dark="screens/prehled-dark.jpg" alt="Přehled dne" data-i18n-attr="alt"></div>
+                    <div class="phone-slide" data-caption="Kalendář směn" data-i18n-attr="data-caption"><img class="phone-screen" data-light="screens/kalendar-light.jpg" data-dark="screens/kalendar-dark.jpg" alt="Kalendář směn" data-i18n-attr="alt"></div>
+                    <div class="phone-slide" data-caption="Energie" data-i18n-attr="data-caption"><img class="phone-screen" data-light="screens/energie-light.jpg" data-dark="screens/energie-dark.jpg" alt="Energie" data-i18n-attr="alt"></div>
+                    <div class="phone-slide" data-caption="Tréninkový plán" data-i18n-attr="data-caption"><img class="phone-screen" data-light="screens/plan-light.jpg" data-dark="screens/plan-dark.jpg" alt="Tréninkový plán" data-i18n-attr="alt"></div>
                     <div class="phone-home-bar"></div>
                 </div>
             </div>
-            <div class="mode-switch" role="group" aria-label="Vzhled">
-                <button type="button" data-mode="light">Světlý</button>
-                <button type="button" data-mode="dark">Tmavý</button>
+            <div class="mode-switch" role="group" aria-label="Vzhled" data-i18n-attr="aria-label">
+                <button type="button" data-mode="light" data-i18n>Světlý</button>
+                <button type="button" data-mode="dark" data-i18n>Tmavý</button>
             </div>
             <div class="gallery-caption"></div>
             <div class="gallery-controls">
-                <button class="gallery-arrow" type="button" data-dir="-1" aria-label="Předchozí">‹</button>
+                <button class="gallery-arrow" type="button" data-dir="-1" aria-label="Předchozí" data-i18n-attr="aria-label">‹</button>
                 <div class="gallery-dots"></div>
-                <button class="gallery-arrow" type="button" data-dir="1" aria-label="Další">›</button>
+                <button class="gallery-arrow" type="button" data-dir="1" aria-label="Další" data-i18n-attr="aria-label">›</button>
             </div>
-            <p class="data-note">Ukázky obsahují skutečná data autora.</p>
+            <p class="data-note" data-i18n>Ukázky obsahují skutečná data autora.</p>
         </div>
 
     </main>
 
     <footer class="site-footer">
-        © 2026 V-arius. Všechna práva vyhrazena.<br>
-        <a href="privacy/?lang=cs">Zásady ochrany osobních údajů</a>
+        <span data-i18n>© 2026 V-arius. Všechna práva vyhrazena.</span><br>
+        <a href="privacy/?lang=cs" data-i18n>Zásady ochrany osobních údajů</a>
     </footer>
 
-    <script src="site.js?v=20261121b"></script>
+    <script src="lang.js?v=20261213"></script>
+    <script src="site.js?v=20261213"></script>
 </body>
 </html>

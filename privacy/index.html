@@ -82,7 +82,12 @@
   var navl = {"cs": ["Úvod", "Funkce", "Příběh", "Otázky", "Soukromí"], "sk": ["Úvod", "Funkcie", "Príbeh", "Otázky", "Súkromie"], "en": ["Home", "Features", "Story", "FAQ", "Privacy"], "de": ["Start", "Funktionen", "Geschichte", "FAQ", "Datenschutz"], "pl": ["Start", "Funkcje", "Historia", "Pytania", "Prywatność"], "uk": ["Головна", "Функції", "Історія", "Питання", "Приватність"], "hu": ["Kezdőlap", "Funkciók", "Történet", "Kérdések", "Adatvédelem"]};
   var q = new URLSearchParams(location.search).get('lang');
   var nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
-  var cur = langs.indexOf(q) >= 0 ? q : (langs.indexOf(nav) >= 0 ? nav : 'en');
+  // volba jazyka je společná pro celý web (lang.js na ostatních stránkách)
+  var st = null;
+  try { st = localStorage.getItem('varius-lang'); } catch (e) {}
+  function save(c) { try { localStorage.setItem('varius-lang', c); } catch (e) {} }
+  var cur = langs.indexOf(q) >= 0 ? q : (langs.indexOf(st) >= 0 ? st : (langs.indexOf(nav) >= 0 ? nav : 'en'));
+  if (langs.indexOf(q) >= 0) save(q);
   var root = document.documentElement;
   function show(c) {
     document.querySelectorAll('article').forEach(function (a) {
@@ -106,7 +111,7 @@
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
   document.querySelectorAll('.sheet-list button').forEach(function (b) {
     b.addEventListener('click', function () {
-      show(b.dataset.set); close();
+      show(b.dataset.set); close(); save(b.dataset.set);
       try { history.replaceState(null, '', '?lang=' + b.dataset.set); } catch (e) {}
     });
   });

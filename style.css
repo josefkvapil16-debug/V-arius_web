@@ -520,3 +520,37 @@ body::after {
     background: rgba(199, 142, 86, 0.18);
     color: var(--ink);
 }
+
+/* ── Jazyky: tlačítko v hlavičce desky + spodní panel (jako menu ze tří teček
+   v aplikaci). Stránka zásad má stejné třídy. ── */
+.i18n-wait body { visibility: hidden; }
+.lang-btn {
+    font-family: var(--font-label); font-size: 10.5px; font-weight: 700; letter-spacing: 1.2px;
+    color: var(--ink-soft); background: rgba(107, 86, 56, 0.08); border: none;
+    border-radius: 8px; padding: 6px 10px; cursor: pointer; flex-shrink: 0;
+}
+.lang-btn:hover { background: rgba(199, 142, 86, 0.25); }
+.sheet-backdrop {
+    position: fixed; inset: 0; background: rgba(207, 189, 149, 0.85);
+    opacity: 0; pointer-events: none; transition: opacity .2s; z-index: 10;
+}
+.sheet {
+    position: fixed; left: 50%; bottom: 0; width: min(520px, 100%);
+    transform: translate(-50%, 105%); transition: transform .25s ease; z-index: 11;
+    padding: 2px 2px 0; border-radius: 12px 12px 0 0;
+    background: linear-gradient(135deg, #3B2A1E, #8B5A2B, #C78F56, #E5B982);
+}
+.sheet .board-inner { border-radius: 10px 10px 0 0; padding-bottom: env(safe-area-inset-bottom); }
+.sheet-open .sheet-backdrop { opacity: 1; pointer-events: auto; }
+.sheet-open .sheet { transform: translate(-50%, 0); }
+.sheet-list { padding: 12px; display: grid; gap: 8px; }
+.sheet-list button {
+    display: flex; justify-content: space-between; align-items: center; width: 100%;
+    font: 500 1rem var(--font-body); color: var(--ink); background: var(--card);
+    border: 1px solid rgba(107, 86, 56, 0.12); border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(107, 86, 56, 0.12); padding: 13px 16px; cursor: pointer;
+}
+.sheet-list button[aria-current="true"] {
+    background: rgba(199, 142, 86, 0.25); border: 1.5px solid var(--copper-hi); font-weight: 600;
+}
+.sheet-list button[aria-current="true"]::after { content: "✓"; color: var(--copper-gold); }

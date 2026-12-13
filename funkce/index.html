@@ -3,35 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <title>V-arius | Funkce</title>
-    <meta name="description" content="Co umí V-arius: směny a kalendář, energie a únava, zdraví, tréninkové plány, mapy, švihadlo, tanec, vybavení a síň slávy.">
+    <title data-i18n>V-arius | Funkce</title>
+    <meta name="description" content="Co umí V-arius: směny a kalendář, energie a únava, zdraví, tréninkové plány, mapy, švihadlo, tanec, vybavení a síň slávy." data-i18n-attr="content">
+    <script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('varius-lang')||(navigator.language||'').slice(0,2);if(l!=='cs'){document.documentElement.className+=' i18n-wait';setTimeout(function(){document.documentElement.classList.remove('i18n-wait')},3000)}}catch(e){}</script>
     <link rel="stylesheet" href="../fonts/fonts.css?v=20261121">
-    <link rel="stylesheet" href="../style.css?v=20261121b">
+    <link rel="stylesheet" href="../style.css?v=20261213">
     <link rel="stylesheet" href="../layout.css?v=20261122">
 </head>
 <body>
 
-    <nav class="app-nav" aria-label="Navigace">
+    <nav class="app-nav" aria-label="Navigace" data-i18n-attr="aria-label">
         <a class="nav-item" href="../">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21"/></svg>
-            Úvod
-        </a>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21"/></svg><span data-nav="0" data-i18n>Úvod</span></a>
         <a class="nav-item" href="./" aria-current="page">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
-            Funkce
-        </a>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg><span data-nav="1" data-i18n>Funkce</span></a>
         <a class="nav-item" href="../pribeh/">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5C4.7 20 4 19.3 4 18.5v-13z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5v-13z"/><path d="M6.5 8h2.5M6.5 11h2.5M15 8h2.5M15 11h2.5"/></svg>
-            Příběh
-        </a>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 5.5C4 4.7 4.7 4 5.5 4H11v16H5.5C4.7 20 4 19.3 4 18.5v-13z"/><path d="M20 5.5c0-.8-.7-1.5-1.5-1.5H13v16h5.5c.8 0 1.5-.7 1.5-1.5v-13z"/><path d="M6.5 8h2.5M6.5 11h2.5M15 8h2.5M15 11h2.5"/></svg><span data-nav="2" data-i18n>Příběh</span></a>
         <a class="nav-item" href="../otazky/">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8 1c0 1.7-2.4 2.2-2.4 3.7"/><circle cx="12" cy="17" r="0.6" fill="currentColor"/></svg>
-            Otázky
-        </a>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 0 1 4.8 1c0 1.7-2.4 2.2-2.4 3.7"/><circle cx="12" cy="17" r="0.6" fill="currentColor"/></svg><span data-nav="3" data-i18n>Otázky</span></a>
         <a class="nav-item" href="../privacy/?lang=cs">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6L12 3z"/><path d="M9 12l2 2 4-4"/></svg>
-            Soukromí
-        </a>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3l7.5 3v5.5c0 4.6-3.2 8.3-7.5 9.5-4.3-1.2-7.5-4.9-7.5-9.5V6L12 3z"/><path d="M9 12l2 2 4-4"/></svg><span data-nav="4" data-i18n>Soukromí</span></a>
     </nav>
 
     <main class="hero-section features">
@@ -39,33 +30,33 @@
             <div class="board-inner">
                 <div class="board-header">
                     <span class="board-dot"></span>
-                    <span class="board-title">Funkce • <span class="js-today"></span></span>
-                    <a class="board-action" href="../" aria-label="Zpět na úvod"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg></a>
+                    <span class="board-title" data-i18n>Funkce • <span class="js-today"></span></span>
+                    <a class="board-action" href="../" aria-label="Zpět na úvod" data-i18n-attr="aria-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/></svg></a>
                 </div>
                 <div class="board-divider"></div>
 
                 <div class="board-body">
                     <section class="section-card features-intro">
-                        <h2 class="section-title">Co V-arius umí</h2>
-                        <p>Tady je přehled hlavních oblastí aplikace. Ukázky obsahují skutečná data autora a dají se přepnout mezi světlým a tmavým vzhledem.</p>
-                        <div class="mode-switch" role="group" aria-label="Vzhled">
-                            <button type="button" data-mode="light">Světlý</button>
-                            <button type="button" data-mode="dark">Tmavý</button>
+                        <h2 class="section-title" data-i18n>Co V-arius umí</h2>
+                        <p data-i18n>Tady je přehled hlavních oblastí aplikace. Ukázky obsahují skutečná data autora a dají se přepnout mezi světlým a tmavým vzhledem.</p>
+                        <div class="mode-switch" role="group" aria-label="Vzhled" data-i18n-attr="aria-label">
+                            <button type="button" data-mode="light" data-i18n>Světlý</button>
+                            <button type="button" data-mode="dark" data-i18n>Tmavý</button>
                         </div>
                     </section>
 
                     <section class="section-card feature">
                         <div>
                             <span class="feature-num">01</span>
-                            <h2>Směny a kalendář</h2>
-                            <p>Rozpis směn je základ, od kterého se odvíjí všechno ostatní. Dá se zobrazit jako kruhový ciferník celého měsíce, nebo jako týdenní rozvrh – podle toho, jak kdo pracuje.</p>
-                            <div class="feature-tags"><span>Ranní / odpolední / noční</span><span>12hodinová rotace</span><span>Týdenní rozvrh</span><span>Přesčasy</span><span>Dojíždění</span><span>Státní svátky</span><span>Statistiky podle směn</span></div>
+                            <h2 data-i18n>Směny a kalendář</h2>
+                            <p data-i18n>Rozpis směn je základ, od kterého se odvíjí všechno ostatní. Dá se zobrazit jako kruhový ciferník celého měsíce, nebo jako týdenní rozvrh – podle toho, jak kdo pracuje.</p>
+                            <div class="feature-tags"><span data-i18n>Ranní / odpolední / noční</span><span data-i18n>12hodinová rotace</span><span data-i18n>Týdenní rozvrh</span><span data-i18n>Přesčasy</span><span data-i18n>Dojíždění</span><span data-i18n>Státní svátky</span><span data-i18n>Statistiky podle směn</span></div>
                         </div>
                         <div class="feature-phone">
                             <div class="phone-mockup">
                                 <div class="phone-frame">
                                     <div class="phone-status-bar"><span class="js-clock"></span><span class="battery-icon"></span></div>
-                                    <div class="phone-slide is-active" data-caption="Kalendář směn"><img class="phone-screen" data-light="../screens/kalendar-light.jpg" data-dark="../screens/kalendar-dark.jpg" alt="Kalendář směn"></div>
+                                    <div class="phone-slide is-active" data-caption="Kalendář směn" data-i18n-attr="data-caption"><img class="phone-screen" data-light="../screens/kalendar-light.jpg" data-dark="../screens/kalendar-dark.jpg" alt="Kalendář směn" data-i18n-attr="alt"></div>
                                     <div class="phone-home-bar"></div>
                                 </div>
                             </div>
@@ -74,15 +65,15 @@
                     <section class="section-card feature">
                         <div>
                             <span class="feature-num">02</span>
-                            <h2>Energie a únava</h2>
-                            <p>Odhad únavy a bdělosti bere v úvahu směnu, spánek, trénink i dojíždění. Díky tomu ukazuje, jak den skutečně zatížil, a předpovídá průběh energie během dne, takže je vidět i nejlepší čas na trénink.</p>
-                            <div class="feature-tags"><span>Model únavy podle směn</span><span>Energie během dne</span><span>Nejlepší čas na trénink</span><span>Spánek a trénink v jednom</span><span>Ženský cyklus a tlak</span></div>
+                            <h2 data-i18n>Energie a únava</h2>
+                            <p data-i18n>Odhad únavy a bdělosti bere v úvahu směnu, spánek, trénink i dojíždění. Díky tomu ukazuje, jak den skutečně zatížil, a předpovídá průběh energie během dne, takže je vidět i nejlepší čas na trénink.</p>
+                            <div class="feature-tags"><span data-i18n>Model únavy podle směn</span><span data-i18n>Energie během dne</span><span data-i18n>Nejlepší čas na trénink</span><span data-i18n>Spánek a trénink v jednom</span><span data-i18n>Ženský cyklus a tlak</span></div>
                         </div>
                         <div class="feature-phone">
                             <div class="phone-mockup">
                                 <div class="phone-frame">
                                     <div class="phone-status-bar"><span class="js-clock"></span><span class="battery-icon"></span></div>
-                                    <div class="phone-slide is-active" data-caption="Energie"><img class="phone-screen" data-light="../screens/energie-light.jpg" data-dark="../screens/energie-dark.jpg" alt="Energie"></div>
+                                    <div class="phone-slide is-active" data-caption="Energie" data-i18n-attr="data-caption"><img class="phone-screen" data-light="../screens/energie-light.jpg" data-dark="../screens/energie-dark.jpg" alt="Energie" data-i18n-attr="alt"></div>
                                     <div class="phone-home-bar"></div>
                                 </div>
                             </div>
@@ -91,15 +82,15 @@
                     <section class="section-card feature">
                         <div>
                             <span class="feature-num">03</span>
-                            <h2>Zdraví a tělo</h2>
-                            <p>Údaje z Apple Health a Health Connect jsou přehledně na jednom místě a vždy v kontextu směn, takže se třeba kroky dělí na pracovní dobu, aktivitu a volno.</p>
-                            <div class="feature-tags"><span>Spánek</span><span>Kroky</span><span>Tep a HRV</span><span>SpO2</span><span>Teplota kůže</span><span>Krevní tlak</span><span>Váha a tělesné míry</span><span>Ženské zdraví</span><span>Zranění na modelu těla</span></div>
+                            <h2 data-i18n>Zdraví a tělo</h2>
+                            <p data-i18n>Údaje z Apple Health a Health Connect jsou přehledně na jednom místě a vždy v kontextu směn, takže se třeba kroky dělí na pracovní dobu, aktivitu a volno.</p>
+                            <div class="feature-tags"><span data-i18n>Spánek</span><span data-i18n>Kroky</span><span data-i18n>Tep a HRV</span><span data-i18n>SpO2</span><span data-i18n>Teplota kůže</span><span data-i18n>Krevní tlak</span><span data-i18n>Váha a tělesné míry</span><span data-i18n>Ženské zdraví</span><span data-i18n>Zranění na modelu těla</span></div>
                         </div>
                         <div class="feature-phone">
                             <div class="phone-mockup">
                                 <div class="phone-frame">
                                     <div class="phone-status-bar"><span class="js-clock"></span><span class="battery-icon"></span></div>
-                                    <div class="phone-slide is-active" data-caption="Zdraví"><img class="phone-screen" data-light="../screens/zdravi-light.jpg" data-dark="../screens/zdravi-dark.jpg" alt="Zdraví"></div>
+                                    <div class="phone-slide is-active" data-caption="Zdraví" data-i18n-attr="data-caption"><img class="phone-screen" data-light="../screens/zdravi-light.jpg" data-dark="../screens/zdravi-dark.jpg" alt="Zdraví" data-i18n-attr="alt"></div>
                                     <div class="phone-home-bar"></div>
                                 </div>
                             </div>
@@ -108,38 +99,38 @@
                     <section class="section-card feature">
                         <div>
                             <span class="feature-num">04</span>
-                            <h2>Tréninky a plány</h2>
-                            <p>Tréninkový plán počítá se směnami a v jednom týdnu spojí silovou i vytrvalostní část. Po ruce je knihovna cviků s modelem těla, a když tréninkový blok skončí, aplikace podle historie navrhne další.</p>
-                            <div class="feature-tags"><span>Editor plánu</span><span>Knihovna cviků</span><span>Model těla</span><span>Silový i vytrvalostní plán</span><span>Návrh dalšího bloku</span><span>Rádce během tréninku</span></div>
+                            <h2 data-i18n>Tréninky a plány</h2>
+                            <p data-i18n>Tréninkový plán počítá se směnami a v jednom týdnu spojí silovou i vytrvalostní část. Po ruce je knihovna cviků s modelem těla, a když tréninkový blok skončí, aplikace podle historie navrhne další.</p>
+                            <div class="feature-tags"><span data-i18n>Editor plánu</span><span data-i18n>Knihovna cviků</span><span data-i18n>Model těla</span><span data-i18n>Silový i vytrvalostní plán</span><span data-i18n>Návrh dalšího bloku</span><span data-i18n>Rádce během tréninku</span></div>
                         </div>
                         <div class="feature-phone phone-gallery" data-gallery>
                             <div class="phone-mockup">
                                 <div class="phone-frame">
                                     <div class="phone-status-bar"><span class="js-clock"></span><span class="battery-icon"></span></div>
-                                    <div class="phone-slide" data-caption="Aktivní plán"><img class="phone-screen" data-light="../screens/plan-light.jpg" data-dark="../screens/plan-dark.jpg" alt="Aktivní plán"></div><div class="phone-slide" data-caption="Vytrvalostní plán a výhled"><img class="phone-screen" data-light="../screens/plan2-light.jpg" data-dark="../screens/plan2-dark.jpg" alt="Vytrvalostní plán a výhled"></div><div class="phone-slide" data-caption="Doporučení podle směn"><img class="phone-screen" data-light="../screens/plan3-light.jpg" data-dark="../screens/plan3-dark.jpg" alt="Doporučení podle směn"></div>
+                                    <div class="phone-slide" data-caption="Aktivní plán" data-i18n-attr="data-caption"><img class="phone-screen" data-light="../screens/plan-light.jpg" data-dark="../screens/plan-dark.jpg" alt="Aktivní plán" data-i18n-attr="alt"></div><div class="phone-slide" data-caption="Vytrvalostní plán a výhled" data-i18n-attr="data-caption"><img class="phone-screen" data-light="../screens/plan2-light.jpg" data-dark="../screens/plan2-dark.jpg" alt="Vytrvalostní plán a výhled" data-i18n-attr="alt"></div><div class="phone-slide" data-caption="Doporučení podle směn" data-i18n-attr="data-caption"><img class="phone-screen" data-light="../screens/plan3-light.jpg" data-dark="../screens/plan3-dark.jpg" alt="Doporučení podle směn" data-i18n-attr="alt"></div>
                                     <div class="phone-home-bar"></div>
                                 </div>
                             </div>
                             <div class="gallery-caption"></div>
                             <div class="gallery-controls">
-                                <button class="gallery-arrow" type="button" data-dir="-1" aria-label="Předchozí">‹</button>
+                                <button class="gallery-arrow" type="button" data-dir="-1" aria-label="Předchozí" data-i18n-attr="aria-label">‹</button>
                                 <div class="gallery-dots"></div>
-                                <button class="gallery-arrow" type="button" data-dir="1" aria-label="Další">›</button>
+                                <button class="gallery-arrow" type="button" data-dir="1" aria-label="Další" data-i18n-attr="aria-label">›</button>
                             </div>
                         </div>
                     </section>
                     <section class="section-card feature">
                         <div>
                             <span class="feature-num">05</span>
-                            <h2>Aktivity a mapy</h2>
-                            <p>Každý trénink má svůj detail s trasou na mapě, rozdělením na úseky a srovnáním s předchozími výkony. Fotky pořízené cestou se ukládají přímo k trase.</p>
-                            <div class="feature-tags"><span>Trasa na mapě</span><span>Úseky</span><span>Srovnání tréninků</span><span>Tepové zóny</span><span>Fotky z trasy</span></div>
+                            <h2 data-i18n>Aktivity a mapy</h2>
+                            <p data-i18n>Každý trénink má svůj detail s trasou na mapě, rozdělením na úseky a srovnáním s předchozími výkony. Fotky pořízené cestou se ukládají přímo k trase.</p>
+                            <div class="feature-tags"><span data-i18n>Trasa na mapě</span><span data-i18n>Úseky</span><span data-i18n>Srovnání tréninků</span><span data-i18n>Tepové zóny</span><span data-i18n>Fotky z trasy</span></div>
                         </div>
                         <div class="feature-phone">
                             <div class="phone-mockup">
                                 <div class="phone-frame">
                                     <div class="phone-status-bar"><span class="js-clock"></span><span class="battery-icon"></span></div>
-                                    <div class="phone-slide is-active" data-caption="Trénink na mapě"><img class="phone-screen" data-light="../screens/mapa-light.jpg" data-dark="../screens/mapa-dark.jpg" alt="Trénink na mapě"></div>
+                                    <div class="phone-slide is-active" data-caption="Trénink na mapě" data-i18n-attr="data-caption"><img class="phone-screen" data-light="../screens/mapa-light.jpg" data-dark="../screens/mapa-dark.jpg" alt="Trénink na mapě" data-i18n-attr="alt"></div>
                                     <div class="phone-home-bar"></div>
                                 </div>
                             </div>
@@ -148,61 +139,61 @@
                     <section class="section-card feature">
                         <div>
                             <span class="feature-num">06</span>
-                            <h2>Nejen běh a posilovna</h2>
-                            <p>Deník zapisuje i aktivity, na které běžné aplikace nemyslí – švihadlo s triky a jejich historií, taneční repertoár s figurami, který se dá s partnerem sdílet přes QR kód, a také zápasy nebo golf.</p>
-                            <div class="feature-tags"><span>Švihadlo a triky</span><span>Taneční repertoár</span><span>Sdílení přes QR</span><span>Zápasy</span><span>Golf</span></div>
+                            <h2 data-i18n>Nejen běh a posilovna</h2>
+                            <p data-i18n>Deník zapisuje i aktivity, na které běžné aplikace nemyslí – švihadlo s triky a jejich historií, taneční repertoár s figurami, který se dá s partnerem sdílet přes QR kód, a také zápasy nebo golf.</p>
+                            <div class="feature-tags"><span data-i18n>Švihadlo a triky</span><span data-i18n>Taneční repertoár</span><span data-i18n>Sdílení přes QR</span><span data-i18n>Zápasy</span><span data-i18n>Golf</span></div>
                         </div>
                         <div class="feature-phone phone-gallery" data-gallery>
                             <div class="phone-mockup">
                                 <div class="phone-frame">
                                     <div class="phone-status-bar"><span class="js-clock"></span><span class="battery-icon"></span></div>
-                                    <div class="phone-slide" data-caption="Švihadlo – souhrn a zátěž"><img class="phone-screen" data-light="../screens/aktivity-light.jpg" data-dark="../screens/aktivity-dark.jpg" alt="Švihadlo – souhrn a zátěž"></div><div class="phone-slide" data-caption="Švihadlo – vývoj a triky"><img class="phone-screen" data-light="../screens/aktivity2-light.jpg" data-dark="../screens/aktivity2-dark.jpg" alt="Švihadlo – vývoj a triky"></div>
+                                    <div class="phone-slide" data-caption="Švihadlo – souhrn a zátěž" data-i18n-attr="data-caption"><img class="phone-screen" data-light="../screens/aktivity-light.jpg" data-dark="../screens/aktivity-dark.jpg" alt="Švihadlo – souhrn a zátěž" data-i18n-attr="alt"></div><div class="phone-slide" data-caption="Švihadlo – vývoj a triky" data-i18n-attr="data-caption"><img class="phone-screen" data-light="../screens/aktivity2-light.jpg" data-dark="../screens/aktivity2-dark.jpg" alt="Švihadlo – vývoj a triky" data-i18n-attr="alt"></div>
                                     <div class="phone-home-bar"></div>
                                 </div>
                             </div>
                             <div class="gallery-caption"></div>
                             <div class="gallery-controls">
-                                <button class="gallery-arrow" type="button" data-dir="-1" aria-label="Předchozí">‹</button>
+                                <button class="gallery-arrow" type="button" data-dir="-1" aria-label="Předchozí" data-i18n-attr="aria-label">‹</button>
                                 <div class="gallery-dots"></div>
-                                <button class="gallery-arrow" type="button" data-dir="1" aria-label="Další">›</button>
+                                <button class="gallery-arrow" type="button" data-dir="1" aria-label="Další" data-i18n-attr="aria-label">›</button>
                             </div>
                         </div>
                     </section>
                     <section class="section-card feature">
                         <div>
                             <span class="feature-num">07</span>
-                            <h2>Vybavení</h2>
-                            <p>Přehled bot, kol a dalšího vybavení, u kterého se sleduje opotřebení po jednotlivých dílech. Nechybí ani servisní deník, záruky a zápůjčky.</p>
-                            <div class="feature-tags"><span>Opotřebení po dílech</span><span>Servisní deník</span><span>Záruky</span><span>Zápůjčky</span><span>Archiv</span></div>
+                            <h2 data-i18n>Vybavení</h2>
+                            <p data-i18n>Přehled bot, kol a dalšího vybavení, u kterého se sleduje opotřebení po jednotlivých dílech. Nechybí ani servisní deník, záruky a zápůjčky.</p>
+                            <div class="feature-tags"><span data-i18n>Opotřebení po dílech</span><span data-i18n>Servisní deník</span><span data-i18n>Záruky</span><span data-i18n>Zápůjčky</span><span data-i18n>Archiv</span></div>
                         </div>
                         <div class="feature-phone phone-gallery" data-gallery>
                             <div class="phone-mockup">
                                 <div class="phone-frame">
                                     <div class="phone-status-bar"><span class="js-clock"></span><span class="battery-icon"></span></div>
-                                    <div class="phone-slide" data-caption="Katalog vybavení"><img class="phone-screen" data-light="../screens/vybaveni-light.jpg" data-dark="../screens/vybaveni-dark.jpg" alt="Katalog vybavení"></div><div class="phone-slide" data-caption="Opotřebení a tipy"><img class="phone-screen" data-light="../screens/vybaveni2-light.jpg" data-dark="../screens/vybaveni2-dark.jpg" alt="Opotřebení a tipy"></div>
+                                    <div class="phone-slide" data-caption="Katalog vybavení" data-i18n-attr="data-caption"><img class="phone-screen" data-light="../screens/vybaveni-light.jpg" data-dark="../screens/vybaveni-dark.jpg" alt="Katalog vybavení" data-i18n-attr="alt"></div><div class="phone-slide" data-caption="Opotřebení a tipy" data-i18n-attr="data-caption"><img class="phone-screen" data-light="../screens/vybaveni2-light.jpg" data-dark="../screens/vybaveni2-dark.jpg" alt="Opotřebení a tipy" data-i18n-attr="alt"></div>
                                     <div class="phone-home-bar"></div>
                                 </div>
                             </div>
                             <div class="gallery-caption"></div>
                             <div class="gallery-controls">
-                                <button class="gallery-arrow" type="button" data-dir="-1" aria-label="Předchozí">‹</button>
+                                <button class="gallery-arrow" type="button" data-dir="-1" aria-label="Předchozí" data-i18n-attr="aria-label">‹</button>
                                 <div class="gallery-dots"></div>
-                                <button class="gallery-arrow" type="button" data-dir="1" aria-label="Další">›</button>
+                                <button class="gallery-arrow" type="button" data-dir="1" aria-label="Další" data-i18n-attr="aria-label">›</button>
                             </div>
                         </div>
                     </section>
                     <section class="section-card feature">
                         <div>
                             <span class="feature-num">08</span>
-                            <h2>Síň slávy</h2>
-                            <p>Místo pro závody, výsledky a medaile, kde se ukládají výsledkové karty s fotkami i trasou, ke kterým se člověk rád vrací.</p>
-                            <div class="feature-tags"><span>Závody</span><span>Výsledky</span><span>Medaile</span><span>Galerie fotek</span></div>
+                            <h2 data-i18n>Síň slávy</h2>
+                            <p data-i18n>Místo pro závody, výsledky a medaile, kde se ukládají výsledkové karty s fotkami i trasou, ke kterým se člověk rád vrací.</p>
+                            <div class="feature-tags"><span data-i18n>Závody</span><span data-i18n>Výsledky</span><span data-i18n>Medaile</span><span data-i18n>Galerie fotek</span></div>
                         </div>
                         <div class="feature-phone">
                             <div class="phone-mockup">
                                 <div class="phone-frame">
                                     <div class="phone-status-bar"><span class="js-clock"></span><span class="battery-icon"></span></div>
-                                    <div class="phone-slide is-active" data-caption="Síň slávy"><img class="phone-screen" data-light="../screens/sin-slavy-light.jpg" data-dark="../screens/sin-slavy-dark.jpg" alt="Síň slávy"></div>
+                                    <div class="phone-slide is-active" data-caption="Síň slávy" data-i18n-attr="data-caption"><img class="phone-screen" data-light="../screens/sin-slavy-light.jpg" data-dark="../screens/sin-slavy-dark.jpg" alt="Síň slávy" data-i18n-attr="alt"></div>
                                     <div class="phone-home-bar"></div>
                                 </div>
                             </div>
@@ -214,10 +205,11 @@
     </main>
 
     <footer class="site-footer">
-        © 2026 V-arius. Všechna práva vyhrazena.<br>
-        <a href="../privacy/?lang=cs">Zásady ochrany osobních údajů</a>
+        <span data-i18n>© 2026 V-arius. Všechna práva vyhrazena.</span><br>
+        <a href="../privacy/?lang=cs" data-i18n>Zásady ochrany osobních údajů</a>
     </footer>
 
-    <script src="../site.js?v=20261121b"></script>
+    <script src="../lang.js?v=20261213"></script>
+    <script src="../site.js?v=20261213"></script>
 </body>
 </html>
