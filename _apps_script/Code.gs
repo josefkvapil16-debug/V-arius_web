@@ -3,7 +3,8 @@
  * Kód žije v repu webu jen jako záloha (_apps_script/ GitHub Pages nepublikuje).
  *
  * Co dělá (podle zásad, kapitola 10):
- *  • doPost  – přijme formulář z webu a zapíše řádek (stejný e-mail = jen doplní telefony),
+ *  • doPost  – přijme formulář z webu a zapíše řádek (stejný e-mail = jen doplní telefony);
+ *              nové přihlášce pošle jedno potvrzení v jazyce webu (texty v Texty.gs),
  *  • odhlášení – odkaz v každé zprávě → potvrzovací stránka → řádek se hned smaže,
  *  • úklid   – každý den smaže řádky starší 2 let,
  *  • rozeslání – menu V-arius → Rozeslat iPhone / Android; kdo už na nic nečeká, smaže se.
@@ -13,8 +14,8 @@
  */
 
 const SHEET = 'Přihlášky';
-const HEAD = ['email', 'iphone', 'android', 'prihlaseno', 'token', 'odeslano_iphone', 'odeslano_android'];
-const C = { email: 0, iphone: 1, android: 2, at: 3, token: 4, sentI: 5, sentA: 6 };
+const HEAD = ['email', 'iphone', 'android', 'prihlaseno', 'token', 'odeslano_iphone', 'odeslano_android', 'jazyk'];
+const C = { email: 0, iphone: 1, android: 2, at: 3, token: 4, sentI: 5, sentA: 6, lang: 7 };
 const KEEP_DAYS = 730;          // 2 roky – stejně jako v zásadách
 const NOTIFY_OWNER = true;      // poslat si e-mail o nové přihlášce
 const PLATFORM = { iphone: { col: C.iphone, sent: C.sentI, name: 'iPhone' },
@@ -29,6 +30,9 @@ function sheet_() {
     sh = ss.insertSheet(SHEET);
     sh.appendRow(HEAD);
     sh.setFrozenRows(1);
+  } else if (sh.getRange(1, HEAD.length).getValue() !== HEAD[HEAD.length - 1]) {
+    // starší tabulka: doplnit záhlaví nového sloupce (jazyk)
+    sh.getRange(1, HEAD.length).setValue(HEAD[HEAD.length - 1]);
   }
   return sh;
 }
@@ -49,7 +53,7 @@ function deleteRows_(idx) {
 
 function doPost(e) {
   const p = (e && e.parameter) || {};
-  if (p.action === 'unsubscribe') return unsubscribe_(p.token);
+  if (p.action === 'unsubscribe') return unsubscribe_(p.token, p.lang);
 
   // Past na roboty: skryté pole musí zůstat prázdné.
   if (p.web) return text_('ok');
@@ -57,6 +61,8 @@ function doPost(e) {
   const ios = p.ios === 'ano', android = p.android === 'ano';
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 200) return text_('bad');
   if (p.souhlas !== 'ano' || (!ios && !android)) return text_('bad');
+  const lang = LANGS.indexOf(p.lang) >= 0 ? p.lang : 'cs';
+  let confirm = null;
 
   const lock = LockService.getScriptLock();
   lock.waitLock(10000);
@@ -68,8 +74,9 @@ function doPost(e) {
       if (ios) sh.getRange(i + 2, C.iphone + 1).setValue('ano');
       if (android) sh.getRange(i + 2, C.android + 1).setValue('ano');
     } else {
-      sh.appendRow([email, ios ? 'ano' : '', android ? 'ano' : '', new Date(),
-                    Utilities.getUuid(), '', '']);
+      const token = Utilities.getUuid();
+      sh.appendRow([email, ios ? 'ano' : '', android ? 'ano' : '', new Date(), token, '', '', lang]);
+      confirm = { token: token, phones: [ios && 'iPhone', android && 'Android'].filter(Boolean) };
       if (NOTIFY_OWNER) {
         MailApp.sendEmail(Session.getEffectiveUser().getEmail(),
           'V-arius: nová přihláška',
@@ -81,23 +88,49 @@ function doPost(e) {
   } finally {
     lock.releaseLock();
   }
+  if (confirm) sendConfirm_(email, lang, confirm);
   return text_('ok');
+}
+
+/** Jedno potvrzení přihlášení (s odkazem na odhlášení). Chyba odeslání přihlášku neruší. */
+function sendConfirm_(email, lang, c) {
+  const t = tx_(lang);
+  try {
+    MailApp.sendEmail({
+      to: email,
+      subject: t.confirmSubject,
+      body: fill_(t.confirmBody, { phones: c.phones.join(t.and), unsub: unsubUrl_(c.token, lang) }),
+      name: 'V-arius',
+    });
+    trashSentCopies_();
+  } catch (err) {
+    console.warn('Potvrzení se nepodařilo odeslat: ' + err);
+  }
+}
+
+function unsubUrl_(token, lang) {
+  return ScriptApp.getService().getUrl() + '?token=' + encodeURIComponent(token) + '&lang=' + lang;
 }
 
 /** Odkaz z e-mailu jen ZOBRAZÍ potvrzení – mazat až po kliknutí na tlačítko
  *  (antiviry v poště odkazy samy otevírají a nesmí nikoho odhlásit). */
 function doGet(e) {
-  const token = String(((e && e.parameter) || {}).token || '');
+  const p = (e && e.parameter) || {};
+  const token = String(p.token || '');
+  const lang = LANGS.indexOf(p.lang) >= 0 ? p.lang : 'cs';
+  const t = tx_(lang);
   const url = ScriptApp.getService().getUrl();
-  return page_('Odhlásit upozornění na vydání V-arius',
-    '<p>Po potvrzení se váš e-mail okamžitě smaže a žádná další zpráva už nepřijde.</p>' +
+  return page_(t.unsubTitle,
+    '<p>' + t.unsubBody + '</p>' +
     '<form method="post" action="' + url + '" target="_top">' +
     '<input type="hidden" name="action" value="unsubscribe">' +
+    '<input type="hidden" name="lang" value="' + lang + '">' +
     '<input type="hidden" name="token" value="' + escape_(token) + '">' +
-    '<button type="submit">Odhlásit a smazat e-mail</button></form>');
+    '<button type="submit">' + t.unsubButton + '</button></form>', lang);
 }
 
-function unsubscribe_(token) {
+function unsubscribe_(token, lang) {
+  const t = tx_(lang);
   token = String(token || '');
   const lock = LockService.getScriptLock();
   lock.waitLock(10000);
@@ -109,8 +142,8 @@ function unsubscribe_(token) {
   } finally {
     lock.releaseLock();
   }
-  return page_('Hotovo', '<p>E-mail je smazaný. Děkujeme za zájem o V-arius.</p>' +
-    '<p><a href="https://www.v-arius.cz/" target="_top">Zpět na web</a></p>');
+  return page_(t.doneTitle, '<p>' + t.doneBody + '</p>' +
+    '<p><a href="https://www.v-arius.cz/" target="_top">' + t.back + '</a></p>', lang);
 }
 
 function text_(s) {
@@ -121,9 +154,9 @@ function escape_(s) {
   return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 }
 
-function page_(title, body) {
+function page_(title, body, lang) {
   return HtmlService.createHtmlOutput(
-    '<meta name="viewport" content="width=device-width, initial-scale=1">' +
+    '<html lang="' + (lang || 'cs') + '"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">' +
     '<style>body{font:16px/1.5 system-ui,sans-serif;background:#F4E9D6;color:#2B2118;margin:0;padding:24px}' +
     'main{max-width:480px;margin:40px auto;background:#FFFBF4;border:1.5px solid #C78F56;border-radius:12px;padding:24px}' +
     'h1{font-size:1.2rem;margin:0 0 12px}button{font:700 .9rem system-ui;padding:12px 20px;border-radius:10px;' +
@@ -213,22 +246,18 @@ function sendBatch_(key) {
   const P = PLATFORM[key];
   const props = PropertiesService.getScriptProperties();
   const link = props.getProperty('link_' + key);
-  const url = ScriptApp.getService().getUrl();
   const sh = sheet_();
   const data = rows_();
   let left = 0;
   data.forEach((r, i) => {
     if (r[P.col] !== 'ano' || r[P.sent]) return;
     if (MailApp.getRemainingDailyQuota() < 2) { left++; return; }
+    const t = tx_(r[C.lang]);
     MailApp.sendEmail({
       to: r[C.email],
-      subject: 'V-arius je venku pro ' + P.name,
-      body: 'Dobrý den,\n\n' +
-        'V-arius je k dispozici pro ' + P.name + ':\n' + link + '\n\n' +
-        'Tuto zprávu dostáváte, protože jste na webu www.v-arius.cz požádali o upozornění na vydání. ' +
-        'Další zprávy už nepřijdou' + (otherWaiting_(r, key) ? ' (kromě upozornění pro druhý zvolený telefon)' : '') + '.\n\n' +
-        'Odhlásit a smazat e-mail: ' + url + '?token=' + r[C.token] + '\n\n' +
-        'Josef Kvapil, V-arius',
+      subject: fill_(t.releaseSubject, { name: P.name }),
+      body: fill_(t.releaseBody, { name: P.name, link: link, other: otherWaiting_(r, key) ? t.other : '',
+                                   unsub: unsubUrl_(r[C.token], r[C.lang]) }),
       name: 'V-arius',
     });
     sh.getRange(i + 2, P.sent + 1).setValue(new Date());
@@ -242,7 +271,18 @@ function sendBatch_(key) {
 /** Odeslané zprávy zůstávají v Odeslané poště s adresou příjemce – do koše
  *  (Gmail koš sám vysype do 30 dnů). */
 function trashSentCopies_() {
-  GmailApp.search('in:sent subject:"V-arius je venku pro"').forEach(t => t.moveToTrash());
+  // jen automatické zprávy přihlášeným (přesné předměty ze Texty.gs) a jen vlákna
+  // bez odpovědi - běžná korespondence ani upozornění sobě se nemažou
+  const subj = [];
+  LANGS.forEach(l => {
+    subj.push(TEXTS[l].confirmSubject);
+    ['iPhone', 'Android'].forEach(n => subj.push(fill_(TEXTS[l].releaseSubject, { name: n })));
+  });
+  const me = Session.getEffectiveUser().getEmail();
+  const q = 'in:sent -to:' + me + ' {' + subj.map(x => 'subject:"' + x.replace(/"/g, '') + '"').join(' ') + '}';
+  GmailApp.search(q).forEach(t => {
+    if (t.getMessageCount() === 1 && subj.indexOf(t.getFirstMessageSubject()) >= 0) t.moveToTrash();
+  });
 }
 
 function otherWaiting_(r, key) {
