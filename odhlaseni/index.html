@@ -8,7 +8,7 @@
     <meta name="description" content="Odhlášení upozornění na vydání V-arius." data-i18n-attr="content">
     <script>try{var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('varius-lang')||(navigator.language||'').slice(0,2);if(l!=='cs'){document.documentElement.className+=' i18n-wait';setTimeout(function(){document.documentElement.classList.remove('i18n-wait')},3000)}}catch(e){}</script>
     <link rel="stylesheet" href="../fonts/fonts.css?v=20261121">
-    <link rel="stylesheet" href="../style.css?v=20261214">
+    <link rel="stylesheet" href="../style.css?v=20261214b">
     <link rel="stylesheet" href="../layout.css?v=20261122">
 </head>
 <body>
@@ -71,7 +71,8 @@
       btn.addEventListener('click', function () {
         btn.disabled = true; err.hidden = true;
         var body = new URLSearchParams({ action: 'unsubscribe', token: token, lang: window.variusLang ? window.variusLang() : 'cs' });
-        function done() { show('.js-ask', false); show('.js-done', true); }
+        // tlačítko zůstane, jen zešedne (disabled) - pod ním potvrzení
+        function done() { show('.js-done', true); }
         // keepalive: prohlížeč požadavek doručí, i když se stránka hned zavře; bez
         // cookies (jako formulář přihlášky - s více účty Google by skript odmítl).
         // Odpověď Googlu trvá na telefonu i několik sekund a u cizí domény je stejně
@@ -79,7 +80,7 @@
         var sent = fetch(box.dataset.endpoint, { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true, body: body });
         done();
         sent
-          .catch(function () { show('.js-ask', true); show('.js-done', false); err.textContent = T('Odeslání se nepovedlo, zkuste to prosím znovu.'); err.hidden = false; btn.disabled = false; });
+          .catch(function () { show('.js-done', false); err.textContent = T('Odeslání se nepovedlo, zkuste to prosím znovu.'); err.hidden = false; btn.disabled = false; });
       });
     })();
     </script>

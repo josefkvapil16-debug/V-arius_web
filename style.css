@@ -554,3 +554,8 @@ body::after {
     background: rgba(199, 142, 86, 0.25); border: 1.5px solid var(--copper-hi); font-weight: 600;
 }
 .sheet-list button[aria-current="true"]::after { content: "✓"; color: var(--copper-gold); }
+
+/* Neaktivní tlačítko (odeslané odhlášení, odesílaný formulář): zešedne. */
+.newsletter-form button:disabled {
+    opacity: 0.45; filter: grayscale(1); cursor: default; box-shadow: none;
+}
