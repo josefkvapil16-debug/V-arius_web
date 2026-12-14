@@ -200,5 +200,13 @@ window.VARIUS_I18N.uk = {
 "<strong>Zotavení po přestání kouření</strong> – časová osa podle Světové zdravotnické organizace (WHO) a amerického CDC.": "<strong>Відновлення після відмови від куріння</strong> – часова шкала за даними Всесвітньої організації охорони здоров'я (ВООЗ) та американського CDC.",
 "Ukázka bude doplněna": "Приклад буде додано",
 "Odeslání se nepovedlo, zkuste to prosím znovu.": "Не вдалося надіслати, спробуйте ще раз.",
-"© 2026 V-arius. Všechna práva vyhrazena.": "© 2026 V-arius. Усі права захищено."
+"© 2026 V-arius. Všechna práva vyhrazena.": "© 2026 V-arius. Усі права захищено.",
+"V-arius | Odhlášení": "V-arius | Відписка",
+"Odhlášení upozornění na vydání V-arius.": "Відписка від повідомлення про вихід V-arius.",
+"Odhlášení • <span class=\"js-today\"></span>": "Відписка • <span class=\"js-today\"></span>",
+"Odhlásit upozornění na vydání": "Відписатися від повідомлення про вихід",
+"Po potvrzení se váš e-mail okamžitě smaže a žádná další zpráva už nepřijde.": "Після підтвердження вашу адресу буде негайно видалено, і більше листів не надійде.",
+"Odhlásit a smazat e-mail": "Відписатися й видалити адресу",
+"Hotovo. E-mail je smazaný a žádná další zpráva už nepřijde. Děkujeme za zájem o V-arius.": "Готово. Адресу видалено, і більше листів не надійде. Дякуємо за інтерес до V-arius.",
+"Odkaz není úplný. Napište prosím na <a href=\"mailto:varius.app@gmail.com\">varius.app@gmail.com</a> a e-mail smažeme ručně.": "Посилання неповне. Напишіть, будь ласка, на <a href=\"mailto:varius.app@gmail.com\">varius.app@gmail.com</a>, і ми видалимо адресу вручну."
 };

@@ -200,5 +200,13 @@ window.VARIUS_I18N.de = {
 "<strong>Zotavení po přestání kouření</strong> – časová osa podle Světové zdravotnické organizace (WHO) a amerického CDC.": "<strong>Erholung nach dem Rauchstopp</strong> – Zeitachse nach der Weltgesundheitsorganisation (WHO) und der US-Behörde CDC.",
 "Ukázka bude doplněna": "Beispiel folgt",
 "Odeslání se nepovedlo, zkuste to prosím znovu.": "Senden fehlgeschlagen, bitte versuchen Sie es erneut.",
-"© 2026 V-arius. Všechna práva vyhrazena.": "© 2026 V-arius. Alle Rechte vorbehalten."
+"© 2026 V-arius. Všechna práva vyhrazena.": "© 2026 V-arius. Alle Rechte vorbehalten.",
+"V-arius | Odhlášení": "V-arius | Abmelden",
+"Odhlášení upozornění na vydání V-arius.": "Benachrichtigung zur Veröffentlichung von V-arius abbestellen.",
+"Odhlášení • <span class=\"js-today\"></span>": "Abmelden • <span class=\"js-today\"></span>",
+"Odhlásit upozornění na vydání": "Benachrichtigung abbestellen",
+"Po potvrzení se váš e-mail okamžitě smaže a žádná další zpráva už nepřijde.": "Nach der Bestätigung wird Ihre E-Mail-Adresse sofort gelöscht und es kommt keine weitere Nachricht.",
+"Odhlásit a smazat e-mail": "Abmelden und E-Mail löschen",
+"Hotovo. E-mail je smazaný a žádná další zpráva už nepřijde. Děkujeme za zájem o V-arius.": "Erledigt. Die E-Mail-Adresse wurde gelöscht, es kommt keine weitere Nachricht. Vielen Dank für Ihr Interesse an V-arius.",
+"Odkaz není úplný. Napište prosím na <a href=\"mailto:varius.app@gmail.com\">varius.app@gmail.com</a> a e-mail smažeme ručně.": "Der Link ist unvollständig. Bitte schreiben Sie an <a href=\"mailto:varius.app@gmail.com\">varius.app@gmail.com</a>, dann löschen wir die E-Mail-Adresse manuell."
 };

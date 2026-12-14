@@ -200,5 +200,13 @@ window.VARIUS_I18N.pl = {
 "<strong>Zotavení po přestání kouření</strong> – časová osa podle Světové zdravotnické organizace (WHO) a amerického CDC.": "<strong>Regeneracja po rzuceniu palenia</strong> – oś czasu według Światowej Organizacji Zdrowia (WHO) i amerykańskiego CDC.",
 "Ukázka bude doplněna": "Przykład zostanie uzupełniony",
 "Odeslání se nepovedlo, zkuste to prosím znovu.": "Nie udało się wysłać, proszę spróbować ponownie.",
-"© 2026 V-arius. Všechna práva vyhrazena.": "© 2026 V-arius. Wszelkie prawa zastrzeżone."
+"© 2026 V-arius. Všechna práva vyhrazena.": "© 2026 V-arius. Wszelkie prawa zastrzeżone.",
+"V-arius | Odhlášení": "V-arius | Wypisanie się",
+"Odhlášení upozornění na vydání V-arius.": "Rezygnacja z powiadomienia o premierze V-arius.",
+"Odhlášení • <span class=\"js-today\"></span>": "Wypisanie się • <span class=\"js-today\"></span>",
+"Odhlásit upozornění na vydání": "Rezygnacja z powiadomienia o premierze",
+"Po potvrzení se váš e-mail okamžitě smaže a žádná další zpráva už nepřijde.": "Po potwierdzeniu adres e-mail zostanie natychmiast usunięty i żadna kolejna wiadomość nie przyjdzie.",
+"Odhlásit a smazat e-mail": "Wypisz się i usuń e-mail",
+"Hotovo. E-mail je smazaný a žádná další zpráva už nepřijde. Děkujeme za zájem o V-arius.": "Gotowe. Adres e-mail został usunięty i żadna kolejna wiadomość nie przyjdzie. Dziękujemy za zainteresowanie V-arius.",
+"Odkaz není úplný. Napište prosím na <a href=\"mailto:varius.app@gmail.com\">varius.app@gmail.com</a> a e-mail smažeme ručně.": "Link jest niepełny. Proszę napisać na <a href=\"mailto:varius.app@gmail.com\">varius.app@gmail.com</a>, a adres usuniemy ręcznie."
 };

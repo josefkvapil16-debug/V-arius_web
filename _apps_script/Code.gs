@@ -108,8 +108,11 @@ function sendConfirm_(email, lang, c) {
   }
 }
 
+/** Odhlašovací odkaz vede na stránku webu, která odhlášení pošle na pozadí (jako
+ *  formulář přihlášky). Stránka skriptu (doGet) při více přihlášených účtech Google
+ *  v prohlížeči hlásí „soubor nelze otevřít“ - zůstává jen pro starší odkazy. */
 function unsubUrl_(token, lang) {
-  return ScriptApp.getService().getUrl() + '?token=' + encodeURIComponent(token) + '&lang=' + lang;
+  return 'https://www.v-arius.cz/odhlaseni/?token=' + encodeURIComponent(token) + '&lang=' + (lang || 'cs');
 }
 
 /** Odkaz z e-mailu jen ZOBRAZÍ potvrzení – mazat až po kliknutí na tlačítko

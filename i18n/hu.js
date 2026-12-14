@@ -200,5 +200,13 @@ window.VARIUS_I18N.hu = {
 "<strong>Zotavení po přestání kouření</strong> – časová osa podle Světové zdravotnické organizace (WHO) a amerického CDC.": "<strong>Regeneráció a dohányzás abbahagyása után</strong> – idővonal az Egészségügyi Világszervezet (WHO) és az amerikai CDC szerint.",
 "Ukázka bude doplněna": "A minta hamarosan elkészül",
 "Odeslání se nepovedlo, zkuste to prosím znovu.": "A küldés nem sikerült, kérjük, próbálja újra.",
-"© 2026 V-arius. Všechna práva vyhrazena.": "© 2026 V-arius. Minden jog fenntartva."
+"© 2026 V-arius. Všechna práva vyhrazena.": "© 2026 V-arius. Minden jog fenntartva.",
+"V-arius | Odhlášení": "V-arius | Leiratkozás",
+"Odhlášení upozornění na vydání V-arius.": "Leiratkozás a V-arius megjelenési értesítéséről.",
+"Odhlášení • <span class=\"js-today\"></span>": "Leiratkozás • <span class=\"js-today\"></span>",
+"Odhlásit upozornění na vydání": "Leiratkozás a megjelenési értesítésről",
+"Po potvrzení se váš e-mail okamžitě smaže a žádná další zpráva už nepřijde.": "A megerősítés után az e-mail-címét azonnal töröljük, és további üzenet nem érkezik.",
+"Odhlásit a smazat e-mail": "Leiratkozás és e-mail törlése",
+"Hotovo. E-mail je smazaný a žádná další zpráva už nepřijde. Děkujeme za zájem o V-arius.": "Kész. Az e-mail-címet töröltük, további üzenet nem érkezik. Köszönjük érdeklődését a V-arius iránt.",
+"Odkaz není úplný. Napište prosím na <a href=\"mailto:varius.app@gmail.com\">varius.app@gmail.com</a> a e-mail smažeme ručně.": "A link hiányos. Kérjük, írjon a <a href=\"mailto:varius.app@gmail.com\">varius.app@gmail.com</a> címre, és az e-mail-címet kézzel töröljük."
 };
